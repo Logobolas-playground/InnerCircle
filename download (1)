@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+*.log
+data.sqlite
+/tmp-images/
+settings.json
+assets/
+test-output.png
+test-gemini-output.png
+smoke.mjs

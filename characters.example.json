@@ -1,0 +1,24 @@
+[
+  {
+    "id": "000000000000000001",
+    "username": "example_user",
+    "displayName": "Example One",
+    "element": "Example One",
+    "refFile": "example-one.png",
+    "referenceImageUrls": [],
+    "animal": "cat in a red hoodie",
+    "personality": "Loud, excitable hype-man",
+    "optIn": true
+  },
+  {
+    "id": "000000000000000002",
+    "username": "another_user",
+    "displayName": "Example Two",
+    "element": "Example Two",
+    "refFile": "example-two.png",
+    "referenceImageUrls": ["https://your-host.example/example-two.png"],
+    "animal": "deadpan grey dog",
+    "personality": "Dry, minimal, sarcastic",
+    "optIn": true
+  }
+]
